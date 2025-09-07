@@ -1,0 +1,127 @@
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+
+
+
+
+
+
+/*
+
+
+.header {
+display:flex;
+background-color: rgba(219, 216, 216, 0.836);
+justify-content: space-between;
+border:1px solid black;
+height: 130px;
+}
+
+.logo {
+     width:160;
+     height: 100%;
+
+}
+
+.nav-items{
+     padding: 0px 20px;
+}
+
+.nav-items > ul {
+
+     font-size: 24px;
+     display: flex;
+     list-style-type: none;
+}
+
+.nav-items > ul > li
+{
+     padding: 10px;
+     margin:10px;
+}
+
+.res-container{
+     display: flex;
+     flex-wrap: wrap;
+
+}
+
+.res-card {
+     margin:5px;
+     padding:5px;
+     width: 176;
+     /* height: 300px;     */
+/*}
+
+.res-card :hover
+{    cursor: pointer;
+     border:1px solid black;
+}
+.res-logo {
+     width : 100%;
+     height: 40%;
+    
+}
+
+.res-card {
+     background-color: rgba(219, 216, 216, 0.836);
+     height: 100%;
+
+ }
+
+
+ /* .res-card {
+     /* your existing styles */
+     /* Add the following styles for adjusting the height and overflow */
+     /* height: 300px; /* or adjust as necessary */
+     /* overflow: scroll; or hidden if you don't want scrollbars */ 
+ 
+ 
+ /* .cuisines-container  */
+     /* max-height: 100px; or adjust as necessary */
+     /* overflow: scroll; or hidden if you don't want scrollbars 
+ } */
+/*
+ .filter-btn {
+     margin: 10px;
+     cursor: pointer;
+ }
+
+ .search-box-com {
+     margin: 10px;
+ }
+
+ .shimmer-container {
+     display: flex;
+     flex-wrap: wrap;
+ }
+
+ .shimmer-card {
+     /* margin :20px;
+     width:176px;
+     //height:400px; 
+     margin:5px;
+     width: 186px;
+     height:400px;
+     background-color: rgba(219, 216, 216, 0.836);
+ }
+ 
+ .login {
+     padding: 0 15px;
+ }
+
+ .filter {
+     display: flex;
+
+ }
+*/
+ 
+
+
